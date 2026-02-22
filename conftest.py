@@ -9,9 +9,10 @@ def driver():
     chrome_options = Options()
     
     web_driver = webdriver.Chrome(options=chrome_options)
+    driver.implicitly_wait(50)
     web_driver.maximize_window()
    
-
+    
    
     yield web_driver
 
